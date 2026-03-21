@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0f0e1a;
+  --card: #1a1830;
+  --purple: #6B21A8;
+  --purple-light: #9333ea;
+  --yellow: #FFD700;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--purple);
+  border-radius: 3px;
+}
+
+/* Hide scrollbar for carousels */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Gradient backgrounds */
+.hero-gradient {
+  background: linear-gradient(135deg, #1a0533 0%, #2d0a6b 40%, #1a0533 100%);
+}
+
+.card-gradient {
+  background: linear-gradient(145deg, #1e1b38 0%, #251e45 100%);
+}
+
+.yellow-gradient {
+  background: linear-gradient(135deg, #FFD700 0%, #e6b800 100%);
+}
+
+.purple-gradient {
+  background: linear-gradient(135deg, #6B21A8 0%, #9333ea 100%);
+}
+
+/* Cap product card visual */
+.cap-visual {
+  position: relative;
+  width: 100%;
+  padding-bottom: 80%;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Holographic shimmer effect */
+.holo-shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 215, 0, 0.15) 30%,
+    rgba(147, 51, 234, 0.2) 50%,
+    rgba(255, 215, 0, 0.15) 70%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2.5s linear infinite;
+}
+
+/* Star rating */
+.star {
+  color: #FFD700;
+  font-size: 1.1rem;
+}
+
+/* Button styles */
+.btn-yellow {
+  background: linear-gradient(135deg, #FFD700 0%, #e6b800 100%);
+  color: #0f0e1a;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn-yellow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);
+}
+
+.btn-purple {
+  background: linear-gradient(135deg, #6B21A8 0%, #9333ea 100%);
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn-purple:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(107, 33, 168, 0.5);
+}
+
+/* Product card hover */
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(107, 33, 168, 0.3);
+}
+
+/* Section divider */
+.section-divider {
+  height: 3px;
+  width: 48px;
+  background: var(--yellow);
+  margin: 12px 0;
+  border-radius: 2px;
+}
+
+/* 3D viewer canvas */
+.three-canvas {
+  border-radius: 16px;
+  overflow: hidden;
+}
