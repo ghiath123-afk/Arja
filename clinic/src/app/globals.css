@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAF6F1;
+  color: #3D2E24;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html[dir='rtl'] body {
+  font-family: var(--font-arabic), var(--font-sans), system-ui, sans-serif;
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto max-w-shell px-6 md:px-10;
+  }
+
+  .display {
+    @apply font-serif tracking-editorial text-bark;
+    font-feature-settings: 'liga' 1, 'calt' 1;
+  }
+
+  .eyebrow {
+    @apply text-xs uppercase tracking-[0.22em] text-mist font-medium;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-hairline;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition-all duration-200;
+  }
+
+  .btn-primary {
+    @apply btn bg-terracotta text-cream hover:bg-clay;
+  }
+
+  .btn-outline {
+    @apply btn border border-bark/20 text-bark hover:border-bark hover:bg-bark hover:text-cream;
+  }
+
+  .btn-ghost {
+    @apply btn text-bark hover:bg-sand;
+  }
+
+  .card {
+    @apply rounded-3xl bg-linen p-8 md:p-10 transition-all duration-300;
+  }
+}
+
+html[dir='rtl'] .display {
+  letter-spacing: 0;
+}
