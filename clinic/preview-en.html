@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Arja Skin Clinic — Monthly Skincare Memberships</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream:'#FAF6F1', sand:'#EFE6D8', linen:'#F3EDE2',
+          terracotta:'#C96A4B', clay:'#A0543B', bark:'#3D2E24',
+          mist:'#8C7B6E', hairline:'#D9CEBD'
+        },
+        fontFamily: {
+          serif:['"Cormorant Garamond"','serif'],
+          sans:['Inter','system-ui','sans-serif']
+        },
+        maxWidth: { shell:'72rem' }
+      }
+    }
+  };
+</script>
+<style>
+  body { font-family:'Inter',system-ui,sans-serif; background:#FAF6F1; color:#3D2E24; }
+  .display { font-family:'Cormorant Garamond',serif; letter-spacing:-0.02em; color:#3D2E24; }
+  .shell { max-width:72rem; margin:0 auto; padding:0 1.5rem; }
+  @media (min-width:768px){ .shell { padding:0 2.5rem; } }
+  .eyebrow { font-size:.75rem; text-transform:uppercase; letter-spacing:.22em; color:#8C7B6E; font-weight:500; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; border-radius:9999px; padding:.75rem 1.5rem; font-size:.875rem; font-weight:500; transition:all .2s; text-decoration:none; }
+  .btn-primary { background:#C96A4B; color:#FAF6F1; }
+  .btn-primary:hover { background:#A0543B; }
+  .btn-outline { border:1px solid rgba(61,46,36,.2); color:#3D2E24; }
+  .btn-outline:hover { background:#3D2E24; color:#FAF6F1; }
+  .card { border-radius:1.5rem; background:#F3EDE2; padding:2.5rem; }
+  details summary { list-style:none; cursor:pointer; }
+  details summary::-webkit-details-marker { display:none; }
+  .lang-bar { position:fixed; top:1rem; right:1rem; z-index:60; background:#FAF6F1; border:1px solid #D9CEBD; border-radius:9999px; padding:.4rem .9rem; font-size:.75rem; }
+  .lang-bar a { color:#C96A4B; text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body>
+
+<div class="lang-bar">EN · <a href="./preview-ar.html">عربي</a></div>
+
+<!-- NAV -->
+<header class="border-b border-hairline bg-cream/90 backdrop-blur">
+  <div class="shell flex items-center justify-between py-5">
+    <div class="display text-2xl">Arja</div>
+    <nav class="hidden md:flex items-center gap-8 text-sm">
+      <a href="#memberships" class="hover:text-terracotta">Memberships</a>
+      <a href="#services" class="hover:text-terracotta">Services</a>
+      <a href="#how" class="hover:text-terracotta">How it works</a>
+      <a href="#faq" class="hover:text-terracotta">FAQ</a>
+    </nav>
+    <a class="btn btn-primary" href="#">Join Now</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative pt-20 pb-24 md:pt-28 md:pb-32 overflow-hidden">
+  <div class="absolute inset-0 -z-10" style="background:linear-gradient(to bottom,rgba(239,230,216,.6),#FAF6F1,#FAF6F1);"></div>
+  <div class="shell grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7">
+      <div class="eyebrow mb-5">Arja Skin Clinic · Memberships</div>
+      <h1 class="display text-5xl md:text-7xl leading-[1.02]">Skin that speaks for itself.</h1>
+      <p class="mt-6 text-lg md:text-xl text-mist max-w-xl leading-relaxed">A monthly program built around what your skin actually needs — from maintenance facials to advanced laser and injectable care. One fee, scheduled care, real results.</p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a class="btn btn-primary" href="#">Start your membership →</a>
+        <a class="btn btn-outline" href="#memberships">See the plans</a>
+      </div>
+      <div class="mt-10 text-sm text-mist">✦ Dermatologist-led · Licensed aestheticians</div>
+    </div>
+    <div class="lg:col-span-5">
+      <div class="aspect-[4/5] rounded-[2rem] relative overflow-hidden"
+           style="background:linear-gradient(135deg,#EFE6D8,#F3EDE2 50%,rgba(201,106,75,.2));">
+        <div class="absolute inset-0" style="background:radial-gradient(circle at 30% 30%,rgba(201,106,75,.25),transparent 60%);"></div>
+        <div class="absolute bottom-0 left-0 p-10 text-bark/70">
+          <div class="display text-2xl">Arja</div>
+          <div class="text-xs uppercase tracking-[.2em] mt-1">est. 2024</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section id="how" class="py-24 md:py-32">
+  <div class="shell">
+    <div class="max-w-2xl">
+      <h2 class="display text-3xl md:text-5xl leading-[1.05]">How the program works</h2>
+      <p class="mt-5 text-mist text-lg">Three steps from consultation to consistent results.</p>
+    </div>
+    <div class="mt-16 grid md:grid-cols-3 gap-6">
+      <div class="card"><div class="display text-4xl text-terracotta">01</div><h3 class="display text-2xl mt-4">Choose your tier</h3><p class="mt-3 text-mist leading-relaxed">Pick Essentials, Advanced, or Signature based on the goal your skin is working toward.</p></div>
+      <div class="card"><div class="display text-4xl text-terracotta">02</div><h3 class="display text-2xl mt-4">Book each month</h3><p class="mt-3 text-mist leading-relaxed">Your treatments are pre-scheduled at our clinic — simply confirm your time with our concierge.</p></div>
+      <div class="card"><div class="display text-4xl text-terracotta">03</div><h3 class="display text-2xl mt-4">Care, consistently</h3><p class="mt-3 text-mist leading-relaxed">Every month delivers the treatments, products and expert check-ins your plan includes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIERS -->
+<section id="memberships" class="py-24 md:py-32" style="background:rgba(239,230,216,.4);">
+  <div class="shell">
+    <div class="max-w-2xl mx-auto text-center">
+      <h2 class="display text-3xl md:text-5xl leading-[1.05]">Three memberships, built around one thing: your skin.</h2>
+      <p class="mt-5 text-mist text-lg">Flat monthly pricing. No surprises, no tiered discount games — each plan includes a complete course of care.</p>
+    </div>
+
+    <div class="mt-16 grid md:grid-cols-3 gap-6 md:gap-8">
+
+      <!-- Essentials -->
+      <div class="rounded-3xl border border-hairline bg-linen p-10 flex flex-col">
+        <h3 class="display text-3xl">Essentials</h3>
+        <div class="mt-2 text-sm text-mist">
+          <span class="inline-block rounded-full bg-sand text-bark px-3 py-1 text-xs">Best for</span>
+          <span class="ml-2">routine maintenance and healthy, glowing skin.</span>
+        </div>
+        <div class="mt-8 flex items-baseline gap-2">
+          <span class="text-xs uppercase tracking-[.2em] text-mist">AED</span>
+          <span class="display text-6xl">699</span>
+          <span class="text-sm text-mist">/ month</span>
+        </div>
+        <div class="my-8 h-px bg-hairline"></div>
+        <ul class="space-y-4 text-sm flex-1">
+          <li class="flex gap-3"><span class="text-terracotta">✓</span> 1 signature facial each month (deep cleanse, exfoliation, mask)</li>
+          <li class="flex gap-3"><span class="text-terracotta">✓</span> Monthly skin check-in with a licensed aesthetician</li>
+          <li class="flex gap-3"><span class="text-terracotta">✓</span> Personalized home-care routine</li>
+          <li class="flex gap-3"><span class="text-terracotta">✓</span> On-request add-ons during your session (extractions, targeted serum)</li>
+        </ul>
+        <a class="mt-10 btn" style="background:#3D2E24;color:#FAF6F1;" href="#">Choose this plan</a>
+      </div>
+
+      <!-- Advanced -->
+      <div class="rounded-3xl border border-terracotta bg-terracotta text-cream p-10 flex flex-col relative">
+        <span class="absolute -top-3 left-8 inline-flex items-center rounded-full bg-bark text-cream px-4 py-1 text-xs uppercase tracking-[.18em]">Most popular</span>
+        <h3 class="display text-3xl" style="color:#FAF6F1">Advanced</h3>
+        <div class="mt-2 text-sm text-cream/70">
+          <span class="inline-block rounded-full bg-white/15 text-cream px-3 py-1 text-xs">Best for</span>
+          <span class="ml-2">active concerns — pigmentation, acne, texture, early signs of aging.</span>
+        </div>
+        <div class="mt-8 flex items-baseline gap-2">
+          <span class="text-xs uppercase tracking-[.2em] text-cream/70">AED</span>
+          <span class="display text-6xl" style="color:#FAF6F1">1,499</span>
+          <span class="text-sm text-cream/70">/ month</span>
+        </div>
+        <div class="my-8 h-px bg-cream/20"></div>
+        <ul class="space-y-4 text-sm flex-1 text-cream/90">
+          <li class="flex gap-3"><span>✓</span> 1 HydraFacial or advanced facial each month</li>
+          <li class="flex gap-3"><span>✓</span> 1 laser or IPL session each month (pigmentation, photofacial, or hair)</li>
+          <li class="flex gap-3"><span>✓</span> Monthly dermatologist consultation</li>
+          <li class="flex gap-3"><span>✓</span> Treatment plan reviewed and updated every visit</li>
+          <li class="flex gap-3"><span>✓</span> Home-care products included in your plan</li>
+        </ul>
+        <a class="mt-10 btn" style="background:#FAF6F1;color:#3D2E24;" href="#">Choose this plan</a>
+      </div>
+
+      <!-- Signature -->
+      <div class="rounded-3xl border border-bark bg-bark text-cream p-10 flex flex-col">
+        <h3 class="display text-3xl" style="color:#FAF6F1">Signature</h3>
+        <div class="mt-2 text-sm text-cream/70">
+          <span class="inline-block rounded-full bg-white/15 text-cream px-3 py-1 text-xs">Best for</span>
+          <span class="ml-2">comprehensive rejuvenation, including injectables.</span>
+        </div>
+        <div class="mt-8 flex items-baseline gap-2">
+          <span class="text-xs uppercase tracking-[.2em] text-cream/70">AED</span>
+          <span class="display text-6xl" style="color:#FAF6F1">2,999</span>
+          <span class="text-sm text-cream/70">/ month</span>
+        </div>
+        <div class="my-8 h-px bg-cream/20"></div>
+        <ul class="space-y-4 text-sm flex-1 text-cream/90">
+          <li class="flex gap-3"><span>✓</span> 2 premium facials each month</li>
+          <li class="flex gap-3"><span>✓</span> 1 laser or light-based treatment each month</li>
+          <li class="flex gap-3"><span>✓</span> 1 injectable session each month — one Botox zone or one filler syringe</li>
+          <li class="flex gap-3"><span>✓</span> Unlimited dermatologist consultations</li>
+          <li class="flex gap-3"><span>✓</span> Quarterly home-care kit refresh</li>
+          <li class="flex gap-3"><span>✓</span> Concierge scheduling and a private suite</li>
+        </ul>
+        <a class="mt-10 btn" style="background:#FAF6F1;color:#3D2E24;" href="#">Choose this plan</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 md:py-32">
+  <div class="shell">
+    <div class="max-w-2xl">
+      <h2 class="display text-3xl md:text-5xl leading-[1.05]">What's inside every plan</h2>
+      <p class="mt-5 text-mist text-lg">The full spectrum of modern skincare, curated by our medical team.</p>
+    </div>
+    <div class="mt-14 grid sm:grid-cols-2 gap-5">
+      <div class="rounded-3xl border border-hairline bg-cream p-10"><div class="text-3xl">💧</div><h3 class="display text-2xl mt-4">Facials & cleanses</h3><p class="mt-3 text-mist leading-relaxed">Signature deep-cleansing, exfoliation, and HydraFacial treatments tailored to your skin type.</p></div>
+      <div class="rounded-3xl border border-hairline bg-cream p-10"><div class="text-3xl">✨</div><h3 class="display text-2xl mt-4">Laser & light</h3><p class="mt-3 text-mist leading-relaxed">Pigmentation, photofacials, skin resurfacing and laser hair removal on clinical-grade devices.</p></div>
+      <div class="rounded-3xl border border-hairline bg-cream p-10"><div class="text-3xl">💉</div><h3 class="display text-2xl mt-4">Injectables</h3><p class="mt-3 text-mist leading-relaxed">Botox, dermal fillers and mesotherapy — delivered only in our Signature tier by qualified practitioners.</p></div>
+      <div class="rounded-3xl border border-hairline bg-cream p-10"><div class="text-3xl">🌿</div><h3 class="display text-2xl mt-4">Products & consults</h3><p class="mt-3 text-mist leading-relaxed">Dermatologist consultations, skin analysis, and home-care routines matched to your monthly plan.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="py-24 md:py-32 bg-bark text-cream">
+  <div class="shell grid lg:grid-cols-2 gap-12 items-start">
+    <h2 class="display text-3xl md:text-5xl leading-[1.05]" style="color:#FAF6F1">Why a membership, not a one-off visit</h2>
+    <ul class="space-y-6">
+      <li class="flex gap-5"><span class="display text-terracotta text-2xl">01</span><span class="text-cream/85 text-lg">Consistency is what actually changes skin — monthly care beats seasonal appointments.</span></li>
+      <li class="flex gap-5"><span class="display text-terracotta text-2xl">02</span><span class="text-cream/85 text-lg">Your plan is reviewed each month so it evolves with your skin.</span></li>
+      <li class="flex gap-5"><span class="display text-terracotta text-2xl">03</span><span class="text-cream/85 text-lg">Priority scheduling, private suites on Signature, and a dedicated concierge.</span></li>
+      <li class="flex gap-5"><span class="display text-terracotta text-2xl">04</span><span class="text-cream/85 text-lg">One predictable monthly fee. No up-selling at the chair.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-24 md:py-32">
+  <div class="shell">
+    <h2 class="display text-3xl md:text-5xl leading-[1.05] text-center">From our members</h2>
+    <div class="mt-16 grid md:grid-cols-3 gap-6">
+      <figure class="card"><div class="text-terracotta text-2xl">❝</div><blockquote class="mt-5 leading-relaxed">Four months in and my skin has never looked this even. The monthly rhythm is what changed it.</blockquote><figcaption class="mt-8 pt-5 border-t border-hairline"><div class="display text-lg">Layla M.</div><div class="text-xs text-mist mt-1">Advanced member</div></figcaption></figure>
+      <figure class="card"><div class="text-terracotta text-2xl">❝</div><blockquote class="mt-5 leading-relaxed">The Signature plan is worth every dirham. It feels like a proper medical program, not a spa day.</blockquote><figcaption class="mt-8 pt-5 border-t border-hairline"><div class="display text-lg">Hessa A.</div><div class="text-xs text-mist mt-1">Signature member</div></figcaption></figure>
+      <figure class="card"><div class="text-terracotta text-2xl">❝</div><blockquote class="mt-5 leading-relaxed">Essentials is perfect for me — one facial a month, a real routine, and I can see the difference.</blockquote><figcaption class="mt-8 pt-5 border-t border-hairline"><div class="display text-lg">Noor K.</div><div class="text-xs text-mist mt-1">Essentials member</div></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-24 md:py-32" style="background:rgba(239,230,216,.4);">
+  <div class="shell">
+    <h2 class="display text-3xl md:text-5xl leading-[1.05] text-center">Questions, answered</h2>
+    <div class="mt-14 max-w-3xl mx-auto divide-y divide-hairline border-y border-hairline">
+      <details class="py-1" open><summary class="flex justify-between py-6"><span class="display text-xl">Can I upgrade or downgrade my tier?</span><span class="text-terracotta">+</span></summary><p class="pb-6 pr-10 text-mist leading-relaxed">Yes. You can change tiers at any time; the new rate applies from your next billing cycle.</p></details>
+      <details class="py-1"><summary class="flex justify-between py-6"><span class="display text-xl">What happens to unused treatments?</span><span class="text-terracotta">+</span></summary><p class="pb-6 pr-10 text-mist leading-relaxed">Each month's treatments roll over for 30 days. After that they expire so your plan stays current with your skin.</p></details>
+      <details class="py-1"><summary class="flex justify-between py-6"><span class="display text-xl">Is there a minimum commitment?</span><span class="text-terracotta">+</span></summary><p class="pb-6 pr-10 text-mist leading-relaxed">No long contracts — memberships are month-to-month. You can pause or cancel with 7 days' notice.</p></details>
+      <details class="py-1"><summary class="flex justify-between py-6"><span class="display text-xl">Who performs the treatments?</span><span class="text-terracotta">+</span></summary><p class="pb-6 pr-10 text-mist leading-relaxed">All treatments are delivered by licensed aestheticians, and injectables by certified medical practitioners.</p></details>
+      <details class="py-1"><summary class="flex justify-between py-6"><span class="display text-xl">Can I gift a membership?</span><span class="text-terracotta">+</span></summary><p class="pb-6 pr-10 text-mist leading-relaxed">Yes — contact our concierge and we'll arrange a gift card for any tier.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="py-20 md:py-28 bg-terracotta text-cream">
+  <div class="shell grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-8">
+      <h2 class="display text-3xl md:text-5xl leading-[1.05]" style="color:#FAF6F1">Your skin's next chapter starts this month.</h2>
+      <p class="mt-5 text-cream/85 text-lg">Speak with our concierge on WhatsApp and we'll help you pick the tier that fits.</p>
+    </div>
+    <div class="lg:col-span-4 flex flex-col gap-3">
+      <a class="btn" style="background:#FAF6F1;color:#3D2E24;" href="#">Message on WhatsApp</a>
+      <a class="btn" style="border:1px solid rgba(250,246,241,.6);color:#FAF6F1;" href="#footer">Visit the clinic</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer" class="bg-cream border-t border-hairline pt-20 pb-10">
+  <div class="shell grid md:grid-cols-4 gap-10">
+    <div class="md:col-span-2">
+      <div class="display text-3xl">Arja</div>
+      <p class="mt-4 text-mist max-w-sm leading-relaxed">Skin that speaks for itself.</p>
+    </div>
+    <div>
+      <div class="eyebrow mb-4">Arja Skin Clinic</div>
+      <div class="text-sm text-bark/80 leading-relaxed">Dubai, United Arab Emirates<br>Sun–Thu · 10:00–21:00<br><span class="text-mist">+971 50 000 0000</span></div>
+    </div>
+    <div>
+      <div class="eyebrow mb-4">Memberships</div>
+      <ul class="space-y-2 text-sm text-bark/80">
+        <li><a href="#memberships" class="hover:text-terracotta">Memberships</a></li>
+        <li><a href="#services" class="hover:text-terracotta">Services</a></li>
+        <li><a href="#faq" class="hover:text-terracotta">FAQ</a></li>
+        <li><a href="#" class="hover:text-terracotta">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="shell mt-16 pt-6 border-t border-hairline text-xs text-mist">© 2026 Arja Skin Clinic. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
