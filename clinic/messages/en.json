@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Arja Skin Clinic — Monthly Skincare Memberships",
+    "description": "Monthly skincare memberships matched to your skin's needs. Facials, lasers, injectables and dermatologist care, all included."
+  },
+  "nav": {
+    "memberships": "Memberships",
+    "services": "Services",
+    "how": "How it works",
+    "faq": "FAQ",
+    "join": "Join Now",
+    "language": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Arja Skin Clinic · Memberships",
+    "title": "Skin that speaks for itself.",
+    "body": "A monthly program built around what your skin actually needs — from maintenance facials to advanced laser and injectable care. One fee, scheduled care, real results.",
+    "ctaPrimary": "Start your membership",
+    "ctaSecondary": "See the plans",
+    "badge": "Dermatologist-led · Licensed aestheticians"
+  },
+  "how": {
+    "title": "How the program works",
+    "subtitle": "Three steps from consultation to consistent results.",
+    "steps": {
+      "choose": { "title": "Choose your tier", "body": "Pick Essentials, Advanced, or Signature based on the goal your skin is working toward." },
+      "book": { "title": "Book each month", "body": "Your treatments are pre-scheduled at our clinic — simply confirm your time with our concierge." },
+      "glow": { "title": "Care, consistently", "body": "Every month delivers the treatments, products and expert check-ins your plan includes." }
+    }
+  },
+  "tiers": {
+    "title": "Three memberships, built around one thing: your skin.",
+    "subtitle": "Flat monthly pricing. No surprises, no tiered discount games — each plan includes a complete course of care.",
+    "monthly": "/ month",
+    "cta": "Choose this plan",
+    "popular": "Most popular",
+    "bestFor": "Best for",
+    "essentials": {
+      "name": "Essentials",
+      "bestFor": "routine maintenance and healthy, glowing skin.",
+      "includes": [
+        "1 signature facial each month (deep cleanse, exfoliation, mask)",
+        "Monthly skin check-in with a licensed aesthetician",
+        "Personalized home-care routine",
+        "On-request add-ons during your session (extractions, targeted serum)"
+      ]
+    },
+    "advanced": {
+      "name": "Advanced",
+      "bestFor": "active concerns — pigmentation, acne, texture, early signs of aging.",
+      "includes": [
+        "1 HydraFacial or advanced facial each month",
+        "1 laser or IPL session each month (pigmentation, photofacial, or hair)",
+        "Monthly dermatologist consultation",
+        "Treatment plan reviewed and updated every visit",
+        "Home-care products included in your plan"
+      ]
+    },
+    "signature": {
+      "name": "Signature",
+      "bestFor": "comprehensive rejuvenation, including injectables.",
+      "includes": [
+        "2 premium facials each month",
+        "1 laser or light-based treatment each month",
+        "1 injectable session each month — one Botox zone or one filler syringe",
+        "Unlimited dermatologist consultations",
+        "Quarterly home-care kit refresh",
+        "Concierge scheduling and a private suite"
+      ]
+    }
+  },
+  "services": {
+    "title": "What's inside every plan",
+    "subtitle": "The full spectrum of modern skincare, curated by our medical team.",
+    "items": {
+      "facials": {
+        "title": "Facials & cleanses",
+        "body": "Signature deep-cleansing, exfoliation, and HydraFacial treatments tailored to your skin type."
+      },
+      "laser": {
+        "title": "Laser & light",
+        "body": "Pigmentation, photofacials, skin resurfacing and laser hair removal on clinical-grade devices."
+      },
+      "injectables": {
+        "title": "Injectables",
+        "body": "Botox, dermal fillers and mesotherapy — delivered only in our Signature tier by qualified practitioners."
+      },
+      "consults": {
+        "title": "Products & consults",
+        "body": "Dermatologist consultations, skin analysis, and home-care routines matched to your monthly plan."
+      }
+    }
+  },
+  "benefits": {
+    "title": "Why a membership, not a one-off visit",
+    "items": [
+      "Consistency is what actually changes skin — monthly care beats seasonal appointments.",
+      "Your plan is reviewed each month so it evolves with your skin.",
+      "Priority scheduling, private suites on Signature, and a dedicated concierge.",
+      "One predictable monthly fee. No up-selling at the chair."
+    ]
+  },
+  "testimonials": {
+    "title": "From our members",
+    "items": [
+      { "quote": "Four months in and my skin has never looked this even. The monthly rhythm is what changed it.", "name": "Layla M.", "plan": "Advanced member" },
+      { "quote": "The Signature plan is worth every dirham. It feels like a proper medical program, not a spa day.", "name": "Hessa A.", "plan": "Signature member" },
+      { "quote": "Essentials is perfect for me — one facial a month, a real routine, and I can see the difference.", "name": "Noor K.", "plan": "Essentials member" }
+    ]
+  },
+  "faq": {
+    "title": "Questions, answered",
+    "items": [
+      { "q": "Can I upgrade or downgrade my tier?", "a": "Yes. You can change tiers at any time; the new rate applies from your next billing cycle." },
+      { "q": "What happens to unused treatments?", "a": "Each month's treatments roll over for 30 days. After that they expire so your plan stays current with your skin." },
+      { "q": "Is there a minimum commitment?", "a": "No long contracts — memberships are month-to-month. You can pause or cancel with 7 days' notice." },
+      { "q": "Who performs the treatments?", "a": "All treatments are delivered by licensed aestheticians, and injectables by certified medical practitioners." },
+      { "q": "Can I gift a membership?", "a": "Yes — contact our concierge and we'll arrange a gift card for any tier." }
+    ]
+  },
+  "finalCta": {
+    "title": "Your skin's next chapter starts this month.",
+    "body": "Speak with our concierge on WhatsApp and we'll help you pick the tier that fits.",
+    "primary": "Message on WhatsApp",
+    "secondary": "Visit the clinic"
+  },
+  "footer": {
+    "tagline": "Skin that speaks for itself.",
+    "clinic": "Arja Skin Clinic",
+    "address": "Dubai, United Arab Emirates",
+    "hours": "Sun–Thu · 10:00–21:00",
+    "rights": "All rights reserved.",
+    "links": {
+      "memberships": "Memberships",
+      "services": "Services",
+      "faq": "FAQ",
+      "contact": "Contact"
+    }
+  }
+}
